@@ -1,0 +1,11 @@
+# 编译生成的可执行文件，不上传到 GitHub
+*.exe
+*.o
+*.obj
+*.out
+
+# Dev-C++ / IDE 临时文件
+*.dev
+*.layout
+*.bak
+*.tmp
